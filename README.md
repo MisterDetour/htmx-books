@@ -1,3 +1,3 @@
 # Reading List App 📚
 
-## Built with htmx + php
+**Built with htmx + php**
